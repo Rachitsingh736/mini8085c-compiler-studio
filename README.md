@@ -250,8 +250,10 @@ A GitHub Actions workflow is included to rerun these checks after pushing the so
 - [Release validation](docs/RELEASE_VALIDATION.md)
 
 
-**Rachit Kumar Singh** 
+## Author
 
-Academic project in Computer System Architecture. ChatGPT and Cursor AI were used as development and documentation assistance; the repository is presented as a learning project.
+**Rachit Kumar Singh**
 
-This repository is not affiliated with Intel. No open-source license has been selected in this release; the team should agree on licensing before adding one.
+Mini8085C Compiler Studio — An academic project focused
+on compiler design, computer architecture, 8085 simulation,
+and interactive 3D visualization.
