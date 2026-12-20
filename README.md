@@ -249,9 +249,8 @@ A GitHub Actions workflow is included to rerun these checks after pushing the so
 - [Limitations](docs/LIMITATIONS.md)
 - [Release validation](docs/RELEASE_VALIDATION.md)
 
-## Project team
 
-**Rachit Kumar Singh** · **Himanshu Prakash**
+**Rachit Kumar Singh** 
 
 Academic project in Computer System Architecture. ChatGPT and Cursor AI were used as development and documentation assistance; the repository is presented as a learning project.
 
