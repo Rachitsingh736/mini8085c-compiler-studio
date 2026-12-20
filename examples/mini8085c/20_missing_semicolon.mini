@@ -1,0 +1,3 @@
+// CSA T6 — missing semicolon (must fail to compile)
+var a;
+a = 5

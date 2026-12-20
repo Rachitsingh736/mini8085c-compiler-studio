@@ -1,0 +1,10 @@
+// Sum from 1 to N using a while loop.
+var n, i, sum;
+
+n = 10;
+i = 1;
+sum = 0;
+while (i < n + 1) {
+    sum = sum + i;
+    i = i + 1;
+}

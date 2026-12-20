@@ -1,0 +1,4 @@
+var a, b, product;
+a = 9;
+b = 0;
+product = a * b;

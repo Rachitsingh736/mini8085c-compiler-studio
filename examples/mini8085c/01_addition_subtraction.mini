@@ -1,0 +1,7 @@
+// Addition and subtraction of unsigned 8-bit values.
+var a, b, sum, diff;
+
+a = 25;
+b = 7;
+sum = a + b;
+diff = a - b;

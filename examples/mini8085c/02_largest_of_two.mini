@@ -1,0 +1,10 @@
+// Largest of two numbers.
+var a, b, max;
+
+a = 18;
+b = 42;
+if (a > b) {
+    max = a;
+} else {
+    max = b;
+}

@@ -1,0 +1,6 @@
+// CSA T4 — multiplication by repeated addition (a=4, b=3 → p=0CH)
+var a, b, p;
+
+a = 4;
+b = 3;
+p = a * b;

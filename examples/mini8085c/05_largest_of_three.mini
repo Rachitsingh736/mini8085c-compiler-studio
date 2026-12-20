@@ -1,0 +1,19 @@
+// Largest of three numbers with nested comparisons.
+var a, b, c, max;
+
+a = 9;
+b = 21;
+c = 14;
+if (a > b) {
+    if (a > c) {
+        max = a;
+    } else {
+        max = c;
+    }
+} else {
+    if (b > c) {
+        max = b;
+    } else {
+        max = c;
+    }
+}

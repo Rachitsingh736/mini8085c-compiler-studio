@@ -1,0 +1,8 @@
+// Bitwise AND, OR, and XOR.
+var a, b, band, bor, bxor;
+
+a = 0x3C;
+b = 0x0F;
+band = a & b;
+bor = a | b;
+bxor = a ^ b;

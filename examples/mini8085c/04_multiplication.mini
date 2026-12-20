@@ -1,0 +1,6 @@
+// Multiplication compiled to repeated addition.
+var a, b, product;
+
+a = 6;
+b = 7;
+product = a * b;

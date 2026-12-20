@@ -1,0 +1,7 @@
+var a, b, eq, ne, lt, gt;
+a = 5;
+b = 8;
+eq = a == b;
+ne = a != b;
+lt = a < b;
+gt = a > b;

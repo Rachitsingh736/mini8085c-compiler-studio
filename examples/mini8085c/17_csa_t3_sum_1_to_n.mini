@@ -1,0 +1,10 @@
+// CSA T3 — sum from 1 to N (N=5 → sum=0FH)
+var n, i, sum;
+
+n = 5;
+i = 1;
+sum = 0;
+while (i < n + 1) {
+    sum = sum + i;
+    i = i + 1;
+}

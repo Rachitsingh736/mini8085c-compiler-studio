@@ -1,0 +1,7 @@
+// CSA T1 — addition and subtraction (a=5, b=3 → c=08H, d=02H)
+var a, b, c, d;
+
+a = 5;
+b = 3;
+c = a + b;
+d = a - b;

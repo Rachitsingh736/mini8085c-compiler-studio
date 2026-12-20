@@ -1,0 +1,7 @@
+// Unsigned 8-bit wraparound.
+var a, b, overflow, underflow;
+
+a = 250;
+b = 10;
+overflow = a + b;
+underflow = 3 - 5;

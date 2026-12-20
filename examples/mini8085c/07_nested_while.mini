@@ -1,0 +1,15 @@
+// Nested while loops: sum of a rectangle of ones.
+var i, j, n, m, total;
+
+n = 3;
+m = 4;
+i = 0;
+total = 0;
+while (i < n) {
+    j = 0;
+    while (j < m) {
+        total = total + 1;
+        j = j + 1;
+    }
+    i = i + 1;
+}

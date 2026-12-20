@@ -1,0 +1,10 @@
+// CSA T2 — largest of two (a=9, b=14 → max=0EH)
+var a, b, max;
+
+a = 9;
+b = 14;
+if (a > b) {
+    max = a;
+} else {
+    max = b;
+}
